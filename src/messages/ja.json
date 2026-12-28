@@ -75,7 +75,7 @@
       },
       "Homelab": {
         "title": "ホームラボ基盤",
-        "description": "Proxmox 上の2ノード k3s クラスタ。Prometheus/Grafana による監視、GitOps による構成管理、Cloudflare Tunnel による公開を行っています。"
+        "description": "Raspberry Pi と Proxmox VM の2ノード k3s クラスタ。GitHub Actions → GHCR → Argo CD でアプリのビルドからデプロイまでを自動化し、Prometheus/Grafana で監視しています。自作の Go 製アプリ homelab-status も稼働中です。外部公開が必要なサービスには Cloudflare Tunnel を使っています。"
       },
       "Portfolio-Website": {
         "title": "本ポートフォリオサイト",

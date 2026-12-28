@@ -9,7 +9,8 @@ export const worksData: Work[] = [
   },
   {
     id: "Homelab",
-    tags: ["Proxmox", "k3s", "Prometheus", "Grafana", "GitOps", "Cloudflare Tunnel"],
+    tags: ["Proxmox", "k3s", "Argo CD", "GitHub Actions", "GitOps", "Prometheus", "Grafana", "Go", "Cloudflare Tunnel"],
+    githubUrl: "https://github.com/Malin502/k8s-homelab-platform",
   },
   {
     id: "Portfolio-Website",
