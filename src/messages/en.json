@@ -75,7 +75,7 @@
       },
       "Homelab": {
         "title": "Homelab Infrastructure",
-        "description": "A two-node k3s cluster on Proxmox, with Prometheus/Grafana monitoring, GitOps-based configuration management, and Cloudflare Tunnel for exposure."
+        "description": "A two-node k3s cluster (Raspberry Pi + a Proxmox VM). Application builds and deployments are automated with GitHub Actions, GHCR, and Argo CD, and the cluster is monitored with Prometheus and Grafana. It also runs homelab-status, a Go app I built. Services that need external access are exposed through Cloudflare Tunnel."
       },
       "Portfolio-Website": {
         "title": "This Portfolio Site",
